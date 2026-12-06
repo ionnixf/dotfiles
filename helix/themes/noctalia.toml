@@ -1,0 +1,119 @@
+# Noctalia Graphite (dark), from ~/.config/noctalia/palettes/Graphite.json.
+# Static palette snapshot with the terminal's background. Preview with :theme noctalia.
+inherits = "base16_default"
+
+"attribute" = "yellow"
+"type" = "cyan"
+"type.enum.variant" = "light-cyan"
+"constructor" = "light-blue"
+"constant" = "yellow"
+"constant.builtin" = "light-yellow"
+"constant.character.escape" = "light-magenta"
+"string" = "green"
+"string.regexp" = "light-green"
+"string.special" = "cyan"
+"comment" = { fg = "muted", modifiers = ["italic"] }
+"variable" = "foreground"
+"variable.parameter" = "gray"
+"variable.builtin" = "light-red"
+"variable.other.member" = "foreground"
+"label" = "cyan"
+"punctuation" = "muted"
+"punctuation.special" = "cyan"
+"keyword" = "magenta"
+"operator" = "cyan"
+"function" = "blue"
+"function.macro" = "light-magenta"
+"function.builtin" = "light-blue"
+"tag" = "blue"
+"namespace" = "light-cyan"
+"special" = "primary"
+
+"markup.heading" = { fg = "primary", modifiers = ["bold"] }
+"markup.list" = "yellow"
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.link.url" = { fg = "cyan", modifiers = ["underlined"] }
+"markup.link.text" = "light-blue"
+"markup.raw" = "green"
+"markup.quote" = "muted"
+
+"ui.background" = { fg = "foreground", bg = "default" }
+"ui.text" = "foreground"
+"ui.text.focus" = { fg = "foreground", bg = "hover", modifiers = ["bold"] }
+"ui.text.inactive" = "muted"
+"ui.text.directory" = "light-blue"
+"ui.linenr" = "muted"
+"ui.linenr.selected" = { fg = "primary", modifiers = ["bold"] }
+"ui.gutter" = { bg = "default" }
+"ui.cursorline.primary" = { bg = "surface" }
+"ui.cursorcolumn.primary" = { bg = "surface" }
+"ui.selection" = { bg = "hover" }
+"ui.selection.primary" = { bg = "selection" }
+"ui.cursor" = { fg = "background", bg = "muted" }
+"ui.cursor.primary" = { fg = "background", bg = "primary" }
+"ui.cursor.match" = { fg = "foreground", bg = "selection", modifiers = ["bold"] }
+"ui.statusline" = { fg = "foreground", bg = "surface" }
+"ui.statusline.inactive" = { fg = "muted", bg = "surface" }
+"ui.statusline.normal" = { fg = "background", bg = "primary", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "background", bg = "light-green", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "background", bg = "light-magenta", modifiers = ["bold"] }
+"ui.statusline.separator" = "outline"
+"ui.bufferline" = { fg = "muted", bg = "default" }
+"ui.bufferline.active" = { fg = "primary", bg = "surface", modifiers = ["bold"] }
+"ui.bufferline.background" = { bg = "default" }
+"ui.popup" = { fg = "foreground", bg = "surface" }
+"ui.popup.info" = { fg = "foreground", bg = "surface" }
+"ui.help" = { fg = "foreground", bg = "surface" }
+"ui.window" = "outline"
+"ui.menu" = { fg = "foreground", bg = "surface" }
+"ui.menu.selected" = { fg = "foreground", bg = "selection", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "outline", bg = "surface" }
+"ui.highlight" = { bg = "hover" }
+"ui.virtual" = "muted"
+"ui.virtual.ruler" = { bg = "surface" }
+"ui.virtual.whitespace" = "outline"
+"ui.virtual.indent-guide" = "outline"
+"ui.virtual.inlay-hint" = { fg = "muted" }
+"ui.virtual.wrap" = "muted"
+"ui.virtual.jump-label" = { fg = "background", bg = "primary", modifiers = ["bold"] }
+
+"diff.plus" = "green"
+"diff.minus" = "red"
+"diff.delta" = "blue"
+"error" = "light-red"
+"warning" = "light-yellow"
+"info" = "light-blue"
+"hint" = "light-cyan"
+"diagnostic.error" = { underline = { color = "light-red", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "light-yellow", style = "curl" } }
+"diagnostic.info" = { underline = { color = "light-blue", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "light-cyan", style = "curl" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+[palette]
+background = "#181818"
+foreground = "#e8e8e8"
+surface = "#282828"
+hover = "#3a3a3a"
+selection = "#4a4a4a"
+primary = "#d8d8d8"
+muted = "#b0b0b0"
+outline = "#555555"
+black = "#242424"
+red = "#c47a7a"
+green = "#8fa98f"
+yellow = "#b9a77a"
+blue = "#9099a8"
+magenta = "#a394aa"
+cyan = "#86a3a3"
+gray = "#d0d0d0"
+light-red = "#d88c8c"
+light-green = "#a1b9a1"
+light-yellow = "#caba8b"
+light-blue = "#a3abb8"
+light-magenta = "#b5a5bb"
+light-cyan = "#99b5b5"
+light-gray = "#b0b0b0"
+white = "#ffffff"

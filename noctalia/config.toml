@@ -1,0 +1,112 @@
+# Graphite: matches the existing i3/Wayfire colors.
+[theme]
+source = "custom"
+custom_palette = "Graphite"
+mode = "dark"
+shell_mode = "follow"
+sync_color_scheme = true
+
+[shell]
+font_family = "JetBrainsMono Nerd Font"
+corner_radius_scale = 0.5
+time_format = "{:%H:%M}"
+date_format = "%d.%m.%Y"
+
+[shell.animation]
+enabled = true
+speed = 1.25
+
+[shell.launcher]
+layout = "simple"
+categories = false
+compact = true
+show_icons = true
+show_app_origin_indicator = false
+sort_by_usage = true
+
+[shell.panel]
+launcher_placement = "floating"
+launcher_position = "center"
+border_width = 1.0
+
+[bar.default]
+position = "top"
+thickness = 30
+margin_ends = 0
+margin_edge = 0
+padding = 8
+widget_spacing = 8
+background_opacity = 0.92
+compositor_blur = false
+radius = 0
+radius_top_left = 0
+radius_top_right = 0
+radius_bottom_left = 0
+radius_bottom_right = 0
+concave_edge_corners = false
+shadow = false
+font_scale = 0.9
+font_weight = 400
+start = ["launcher", "wallpaper", "workspaces"]
+center = ["active_window"]
+end = ["tray", "cpu", "ram", "network", "volume", "keyboard_layout", "notifications", "clipboard", "clock", "control-center", "session"]
+
+[widget.workspaces]
+style = "minimal"
+show_labels = true
+show_icons = false
+label_source = "id"
+max_label_chars = 2
+font_scale = 1.05
+focused_color = "#eeeeee"
+occupied_color = "#aaaaaa"
+empty_color = "#888888"
+change_color_on_hover = false
+
+[widget.active_window]
+max_length = 320.0
+min_length = 0.0
+title_scroll = "none"
+
+[widget.clock]
+format = "{:%d.%m  %H:%M}"
+
+[widget.keyboard_layout]
+hide_when_single_layout = false
+
+[notification]
+position = "top_right"
+width = 360
+max_visible = 3
+history_retention_hours = 24
+background_opacity = 0.97
+offset_x = 12
+offset_y = 12
+
+[osd]
+position = "top_center"
+hide_delay_ms = 1200
+
+[audio]
+enable_volume_sounds = false
+enable_screenshot_sounds = false
+enable_power_sounds = false
+sound_volume = 0.3
+
+[control_center]
+width = 700
+sidebar = "compact"
+
+# Wallpaper is managed by Noctalia.
+[wallpaper]
+enabled = true
+directory = "/home/ion/Pictures/Wallpapers"
+
+[dock]
+enabled = false
+
+[desktop_widgets]
+enabled = false
+
+[weather]
+enabled = false

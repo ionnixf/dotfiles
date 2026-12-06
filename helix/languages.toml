@@ -1,0 +1,87 @@
+# Override only what differs from Helix's bundled language settings.
+# C / C++: project .clang-format controls style; WebKit defaults to four spaces.
+[[language]]
+name = "c"
+auto-format = true
+formatter = { command = "clang-format", args = ["--style=file", "--assume-filename=%{buffer_name}", "--fallback-style=WebKit"] }
+indent = { tab-width = 4, unit = "    " }
+
+[[language]]
+name = "cpp"
+auto-format = true
+formatter = { command = "clang-format", args = ["--style=file", "--assume-filename=%{buffer_name}", "--fallback-style=WebKit"] }
+indent = { tab-width = 4, unit = "    " }
+
+# Python
+[[language]]
+name = "python"
+auto-format = true
+formatter = { command = "ruff", args = ["format", "--stdin-filename", "%{buffer_name}", "-"] }
+language-servers = ["basedpyright", { name = "ruff", except-features = ["hover"] }]
+
+[language-server.basedpyright]
+command = "basedpyright-langserver"
+args = ["--stdio"]
+
+[language-server.basedpyright.config.basedpyright]
+disableOrganizeImports = true
+
+[language-server.basedpyright.config.basedpyright.analysis]
+typeCheckingMode = "standard"
+
+[language-server.ruff]
+command = "ruff"
+args = ["server"]
+
+# Rust
+[[language]]
+name = "rust"
+auto-format = true
+language-servers = ["rust-analyzer"]
+
+[language-server.rust-analyzer.config]
+check.command = "check"
+# Matches the installed Fedora rustc 1.99.1; update with the compiler.
+cargo.sysrootSrc = "/home/ion/.local/share/helix/rust-src-1.99.1/library"
+
+# Go: gopls provides completion, navigation, diagnostics and code actions.
+[[language]]
+name = "go"
+auto-format = true
+language-servers = ["gopls"]
+formatter = { command = "gofmt" }
+indent = { tab-width = 4, unit = "\t" }
+
+[[language]]
+name = "gomod"
+language-servers = ["gopls"]
+
+[[language]]
+name = "gowork"
+language-servers = ["gopls"]
+
+[[language]]
+name = "gotmpl"
+language-servers = ["gopls"]
+
+[language-server.gopls]
+command = "gopls"
+
+[language-server.gopls.config]
+staticcheck = true
+
+[language-server.gopls.config.hints]
+assignVariableTypes = true
+compositeLiteralFields = true
+constantValues = true
+parameterNames = true
+rangeVariableTypes = true
+
+# Elixir / HEEx: use ElixirLS formatting to honor .formatter.exs and plugins.
+[[language]]
+name = "elixir"
+auto-format = true
+
+[[language]]
+name = "heex"
+auto-format = true
