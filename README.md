@@ -5,6 +5,7 @@ Current desktop setup built around **Niri**, **Noctalia**, **Helix**, **Foot / A
 ## Contents
 
 - `niri/` — Niri compositor config (`config.kdl`, plus fallback `waybar.css` / `waybar.jsonc`)
+- `umbriel/` — Umbriel compositor config (`config.toml`)
 - `noctalia/` — Noctalia shell config (`config.toml`) and custom `Graphite.json` palette
 - `helix/` — Helix editor config (`config.toml`, `languages.toml`, `CONFIGURATION.md`, `themes/noctalia.toml`)
 - `foot/` — Foot terminal config (`foot.ini`)

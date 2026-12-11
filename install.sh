@@ -26,6 +26,8 @@ link_item "$DOTFILES_DIR/niri/config.kdl" "$CONFIG_HOME/niri/config.kdl"
 link_item "$DOTFILES_DIR/niri/waybar.css" "$CONFIG_HOME/niri/waybar.css"
 link_item "$DOTFILES_DIR/niri/waybar.jsonc" "$CONFIG_HOME/niri/waybar.jsonc"
 
+link_item "$DOTFILES_DIR/umbriel/config.toml" "$CONFIG_HOME/umbriel/config.toml"
+
 link_item "$DOTFILES_DIR/noctalia/config.toml" "$CONFIG_HOME/noctalia/config.toml"
 link_item "$DOTFILES_DIR/noctalia/palettes/Graphite.json" "$CONFIG_HOME/noctalia/palettes/Graphite.json"
 
