@@ -47,9 +47,15 @@ concave_edge_corners = false
 shadow = false
 font_scale = 0.9
 font_weight = 400
-start = ["launcher", "wallpaper", "workspaces"]
+start = ["launcher", "wallpaper", "workspaces", "umbriel_layout"]
 center = ["active_window"]
 end = ["tray", "cpu", "ram", "network", "volume", "keyboard_layout", "notifications", "clipboard", "clock", "control-center", "session"]
+
+[widget.umbriel_layout]
+type = "noctalia/umbriel-companion:bar"
+display_mode = "layout"
+show_layout_name = true
+scroll_cycles_layout = false
 
 [widget.workspaces]
 style = "minimal"
