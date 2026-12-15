@@ -1,0 +1,14 @@
+[Desktop Entry]
+DefaultProfile=Graphite Neutral.profile
+
+[General]
+ConfigVersion=1
+
+[MainWindow]
+MenuBar=Disabled
+
+[Notification Messages]
+CloseAllTabs=true
+
+[UiSettings]
+ColorScheme=

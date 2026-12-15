@@ -1,0 +1,47 @@
+[Desktops]
+Id_1=7f7adb0f-6968-40a7-90d0-c73836321a3d
+Id_10=e5f97d36-cf03-467b-b5ef-7beb458bdac9
+Id_2=4faaff0b-5f86-4540-b74a-b7269ef3f633
+Id_3=499754c3-88f4-494f-9303-39fbef53dd3f
+Id_4=a6333d7a-7f67-46aa-9229-a0326faf4c5f
+Id_5=abf4a3e1-d5b5-4031-9411-3e940b13e7a6
+Id_6=ed78487a-ddac-45aa-98a8-87ef0ff22943
+Id_7=4f2ab569-a286-41d2-861a-8ebf43cd056f
+Id_8=0e5f2791-bdc3-4fee-ae7b-a4a8ea95063c
+Id_9=ff05c686-62f4-4dc3-8003-dfd9ee8d3f77
+Name_10=10
+Name_5=5
+Name_6=6
+Name_7=7
+Name_8=8
+Name_9=9
+Number=10
+Rows=1
+
+[ElectricBorders]
+TopLeft=None
+
+[MouseBindings]
+CommandAll1=Activate, raise and move
+CommandAll3=Activate, raise and resize
+CommandAllKey=Meta
+
+[NightColor]
+Active=true
+NightTemperature=3800
+
+[Plugins]
+karouselEnabled=true
+
+[Script-karousel]
+gapsInnerHorizontal=10
+gapsInnerVertical=10
+gapsOuterBottom=10
+gapsOuterLeft=10
+gapsOuterRight=10
+gapsOuterTop=10
+presetWidths=33%, 50%, 67%, 100%
+
+[Windows]
+DelayFocusInterval=100
+FocusPolicy=FocusFollowsMouse

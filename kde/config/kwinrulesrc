@@ -1,0 +1,10 @@
+[2c2fbb0e-3cfa-4307-8cb1-1f12df3591a6]
+Description=Konsole without window decorations
+decorationpolicy=none
+decorationpolicyrule=2
+types=1
+wmclass=org.kde.konsole
+wmclassmatch=1
+
+[General]
+Order=2c2fbb0e-3cfa-4307-8cb1-1f12df3591a6

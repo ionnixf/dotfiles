@@ -1,0 +1,5 @@
+[Layout]
+LayoutList=us,ru
+Options=compose:ralt,ctrl:nocaps
+ResetOldOptions=true
+Use=true
